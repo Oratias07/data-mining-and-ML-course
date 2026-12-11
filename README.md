@@ -31,6 +31,8 @@ data, model and evaluation approach and verify the results.
 | `lab02` | Text preprocessing, KNN & model evaluation | `CountVectorizer`, effect of stop words on vocabulary size, K-nearest neighbors, confusion matrix, precision / recall / F1, ROC-AUC, cross-validation |
 | `lab03` | Distance measures & hierarchical clustering | Euclidean vs. Manhattan distances, single / complete / average linkage, dendrograms, extracting clusters with `fcluster` |
 | `lab04` | K-means, Gaussian mixture models (EM) & validation | Elbow method (inertia), silhouette score, GMM soft assignments and the most uncertain sample |
+| `lab05` | Decision trees: impurity, pruning & overfitting | Manual Gini impurity and Gini gain of a split, train vs. test accuracy across `max_depth` values, finding the overfitting point (breast cancer dataset) |
+| `lab06` | Ensemble learning & anomaly detection | Random forest size (`n_estimators`) tuning, feature importances of random forest vs. AdaBoost, Isolation Forest contamination rates and detected outliers |
 
 ### What the files in each lab are
 
