@@ -33,6 +33,7 @@ data, model and evaluation approach and verify the results.
 | `lab04` | K-means, Gaussian mixture models (EM) & validation | Elbow method (inertia), silhouette score, GMM soft assignments and the most uncertain sample |
 | `lab05` | Decision trees: impurity, pruning & overfitting | Manual Gini impurity and Gini gain of a split, train vs. test accuracy across `max_depth` values, finding the overfitting point (breast cancer dataset) |
 | `lab06` | Ensemble learning & anomaly detection | Random forest size (`n_estimators`) tuning, feature importances of random forest vs. AdaBoost, Isolation Forest contamination rates and detected outliers |
+| `lab07` | Support vector machines: soft margin & kernels | Effect of `C` on support-vector count and train/test accuracy (linear SVM), linear vs. polynomial vs. RBF kernels (accuracy, F1, support vectors), `GridSearchCV` tuning of RBF `C` and `gamma` (banknote authentication dataset) |
 
 ### What the files in each lab are
 
